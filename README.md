@@ -32,3 +32,8 @@ $ pip install -r requirments.txt
 $ cp .env.example.env
 ```
 set your enviroment variables in the `.env` file. like `OPENAI_APK_KEY` value.
+
+## Run the fastAPI server 
+```bash
+$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
+```
