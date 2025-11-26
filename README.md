@@ -20,3 +20,15 @@ $ conda activate mini-rag
 ```bash
 export PS1="\[\033[01;32m\]\u@\h:\w\n\[\033[00m\]\$ "
 ```
+## install the required packages 
+
+```bash
+$ pip install -r requirments.txt
+
+```
+### setup the enviroment variables
+
+```bash 
+$ cp .env.example.env
+```
+set your enviroment variables in the `.env` file. like `OPENAI_APK_KEY` value.
