@@ -1,0 +1,55 @@
+{
+	"info": {
+		"_postman_id": "ae375a75-f630-4d18-b68b-3d2f97f5f669",
+		"name": "mini-rag-app",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "50377613",
+		"_collection_link": "https://usuf-gomaa-4238712.postman.co/workspace/Gomaa's-Workspace~5d836a94-f2a5-4962-899b-881d953554b8/collection/50377613-ae375a75-f630-4d18-b68b-3d2f97f5f669?action=share&source=collection_link&creator=50377613"
+	},
+	"item": [
+		{
+			"name": "hola-request",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{api}}welcome",
+					"host": [
+						"{{api}}welcome"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "api",
+			"value": "http://localhost:5000/"
+		}
+	]
+}
