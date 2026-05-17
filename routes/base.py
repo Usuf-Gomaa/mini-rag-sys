@@ -1,14 +1,14 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter  
 import os
 
-
+#to define the router 
 base_router =APIRouter(
     prefix= "/api/v1",
     tags = ["api_v1"],
 )
 
-@base_router.get("/")
-async def welcome():
+@base_router.get("/") #decorator
+async def welcome(): #async : asynchronus يفضل عشان بعد كده في البيرفومنس 
     app_name= os.getenv('APP_NAME')
     app_version= os.getenv('APP_VERSION')
     return{

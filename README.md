@@ -35,7 +35,7 @@ set your enviroment variables in the `.env` file. like `OPENAI_APK_KEY` value.
 
 ## Run the fastAPI server 
 ```bash
-$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
+$ ~/miniconda3/envs/mini-rag-app/bin/python3 -m uvicorn main:app --reload --host 0.0.0.0 --port 5000 
 ```
 ## POSTMAN COLLECTION 
 
