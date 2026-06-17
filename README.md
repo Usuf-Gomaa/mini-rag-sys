@@ -40,3 +40,16 @@ $ ~/miniconda3/envs/mini-rag-app/bin/python3 -m uvicorn main:app --reload --host
 ## POSTMAN COLLECTION 
 
 DOwnload the POSTMAN collection from [/assets/mini-rag-app.postman_collection.json](/assets/mini-rag-app.postman_collection.json)
+
+## Run Docker Compose Services
+
+```bash 
+$ cd docker
+$cp.env.example .env
+```
+
+- update `.env` with your credentials 
+
+
+
+```bash
