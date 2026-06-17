@@ -11,7 +11,7 @@ async def startup_db_cllent():
     settings = get_settings()
 
 
-    app.mongo_con=AsyncIOMotorClient(settings.MONGODB_URL)
+    app.mongo_conn=AsyncIOMotorClient(settings.MONGODB_URL)
     app.db_client = app.mongo_conn[settings.MONGODB_DATABASE]
 
 

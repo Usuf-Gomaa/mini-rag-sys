@@ -3,7 +3,7 @@ from typing import Optional
 from bson.objectid import ObjectId 
  
 class project(BaseModel):
-    _id: Optional[ObjectId]
+    id: Optional[ObjectId] = Field(None,alias="_id")
     project_id:str =Field(...,min_length=1)
 
 
@@ -14,8 +14,8 @@ class project(BaseModel):
         
         return value
     
-    class config:
-        abitrary_types_allowed = True 
+    class Config:
+        arbitrary_types_allowed = True 
 
 
         
