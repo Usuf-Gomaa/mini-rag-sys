@@ -29,7 +29,7 @@ class ProjectModel(BaseDataModel):
     #  التعديل: غيرنا اسم الـ parameter لـ project_obj عشان نلغي الـ TypeError تماماً
     async def create_projects(self, project_obj: project):
         result = await self.collection.insert_one(project_obj.dict(by_alias=True, exclude_unset=True))
-        project_obj._id = result.inserted_id
+        project_obj.id = result.inserted_id
 
         return project_obj
  
